@@ -1,3 +1,3 @@
 * [Home](Home)
 * [Plugin Development](Plugin-Development)
-  + [Quick Start](Quick-Start)
+  + [Tutorial: Simple plugin](Tutorial:-Simple-plugin)
