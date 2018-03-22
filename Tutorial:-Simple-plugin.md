@@ -1,3 +1,6 @@
+Don't like the step-by-step approach?<br/>Skip directly to the complete plugin sample:
+[SwissTool.Ext.WpfSample](https://github.com/winkvist/SwissTool.Ext.WpfSample)
+
 # 1. Create plugin project
 Create a new Class Library (.NET Framework) project in Visual Studio, targeting .NET 4.5.2 or above.
 
