@@ -24,7 +24,7 @@ This is the metadata used by SwissTool to present the plugin.
 Add a new class file to the project. You can name it anything you like, I will use ExtensionDemo.cs for this tutorial.
 The class must derive from **ExtensionBase**, also make sure to override the **Initialize** method which will be your entry point of your custom code.
 
-**Note:** You will need to add a reference to PresentationFramework to use MessageBox in the following example.
+**Note:** You will need to add a reference to PresentationFramework and PresentationCore to use MessageBox and BitmapImage in the following example.
 
 ```csharp
 namespace SwissTool.Ext.Demo
