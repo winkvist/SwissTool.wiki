@@ -88,6 +88,9 @@ Each action have the following properties:
 
 Menu items have the same definition except for Identifier and DefaultHotKey.
 
+Add an icon image and set the Build Action to Resource:<br/><br/>
+<img src="https://github.com/winkvist/SwissTool/blob/master/docs/wiki/tutorial/2001_add_icon.jpeg" width="400px">
+
 # 5. Package plugin
 Build the solution. The file SwissTool.Ext.Demo.dll will be created.
 
