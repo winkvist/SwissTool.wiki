@@ -1,1 +1,5 @@
-Welcome to the SwissTool wiki!
+## Welcome to SwissTool
+
+### Let's get started
+
+* [Plugin development](Plugin-Development)
